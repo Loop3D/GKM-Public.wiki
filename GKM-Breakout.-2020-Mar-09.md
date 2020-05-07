@@ -26,7 +26,4 @@
     * WP3: refine ontology for WP3 needs	Apr 2020 – Aug 2020
     * WP3: integrate GKM with WP3 code	        Ottawa workshop
 
-
-# Notes
-
 [[return to GKM Public Wiki Home|GKM Public Wiki Home]]
