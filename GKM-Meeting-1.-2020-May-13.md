@@ -1,4 +1,4 @@
-[[return to GKM Public Wiki Home|GKM Public Wiki Home]]
+[[return to GKM Public Wiki Home|Home]]
 
 # Details
 * **Date:** Wed 13 May 2020 (NA, EU) | Thurs 14 May 2020 (AU)
@@ -19,4 +19,4 @@
 
 # Notes
 
-[[return to GKM Public Wiki Home|GKM Public Wiki Home]]
+[[return to GKM Public Wiki Home|Home]]
