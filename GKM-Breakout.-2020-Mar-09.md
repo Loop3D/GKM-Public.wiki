@@ -1,4 +1,4 @@
-[[return to GKM Public Wiki Home|GKM Public Wiki Home]]
+[[return to GKM Public Wiki Home|Home]]
 
 # Details
 * **Date:** Mon 09 Mar 2020
@@ -26,4 +26,4 @@
     * WP3: refine ontology for WP3 needs...............Apr 2020 – Aug 2020
     * WP3: integrate GKM with WP3 code...............Ottawa workshop
 
-[[return to GKM Public Wiki Home|GKM Public Wiki Home]]
+[[return to GKM Public Wiki Home|Home]]
