@@ -7,7 +7,6 @@
     * Meeting ID: 853 1904 5260
     * Password: 991111
 
-
 # Agenda
 * **Objective:** self-organize, discuss progress, plan next steps
 1. Welcome
@@ -17,6 +16,20 @@
     * Next steps: documentation, testing (volunteers)
 4. Final discussion
 
-# Notes
+# Outcomes
+1. **WP1 activity update**
+  * text-mining: proposal submitted for further work
+  * consistency-checking: progress on implementation re: navigating 3D models
+  * ontology: draft completed, documentation in progress, ready to test
+  * know. repository: exploring OntoDB option
+2. **Monthly meetings**
+  * To be summary in nature: specific technical sessions for specific issues 
+  * Meeting times to be alternated, to distribute pain (**??**)
+3. **Next steps**
+  * Ontology testing
+    * GSC, BGS, GA to do early testing; WP0, WP2 and WP3 to follow
+    * Early testers to nominate technical participants (by email to Boyan)
+    * Follow-up technical sessions for testing to be arranged
+    * Global petrophysics to be provided to WP1 for early testing (Mark Lindsay)
 
 [[return to GKM Public Wiki Home|Home]]
