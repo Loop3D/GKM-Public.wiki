@@ -24,7 +24,10 @@
   * know. repository: exploring OntoDB option
 2. **Monthly meetings**
   * To be summary in nature: separate technical sessions for specific issues 
-  * Meeting times to be alternated, to distribute pain
+  * Meeting times to be alternated, to distribute pain  (*proposed*)
+  * Next meeting: Wed 10 June.
+    * Time 1: Tucson 5 :00 | Ottawa 8:00 | London 13:00 | Paris 14:00 | Perth 20:00 | Canberra 22:00
+
 3. **Next steps**
   * Ontology testing
     * GSC, BGS, GA to do early testing; WP0, WP2 and WP3 to follow
