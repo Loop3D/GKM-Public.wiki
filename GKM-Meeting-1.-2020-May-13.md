@@ -23,8 +23,8 @@
   * ontology: draft completed, documentation in progress, ready to test
   * know. repository: exploring OntoDB option
 2. **Monthly meetings**
-  * To be summary in nature: specific technical sessions for specific issues 
-  * Meeting times to be alternated, to distribute pain (**??**)
+  * To be summary in nature: separate technical sessions for specific issues 
+  * Meeting times to be alternated, to distribute pain
 3. **Next steps**
   * Ontology testing
     * GSC, BGS, GA to do early testing; WP0, WP2 and WP3 to follow
