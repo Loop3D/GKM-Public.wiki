@@ -2,7 +2,7 @@
 
 # Details
 * **Date:** Wed 15 July 2020 (NA, EU) | Thurs 16 July 2020 (AU)
-* **Time 1:** Tucson 5 :00 | Ottawa 8:00 | London 13:00 | Paris 14:00 | Perth 20:00 | Canberra 22:00
+* **Time 1:** Perth 5:00 | Canberra 7:00 | Tucson 14:00 | Ottawa 17:00 | London 22:00 | Paris 23:00 |
 * **Zoom (click to join):** 
     * Meeting ID: 
     * Password:
