@@ -9,7 +9,7 @@
 
 # Agenda
 1. Welcome
-2. Roundtable: Text-mining (BGS), Consistency-checking (GSC), Ontology (GSC), Repository (GA)
+2. Roundtable: BGS, GSC, GA, UWA, Other
 3. Technical discussion
 4. Next steps
 
