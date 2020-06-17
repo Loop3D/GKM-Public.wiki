@@ -9,6 +9,12 @@
 
 # Agenda
 1. Welcome
+2. Roundtable
+3. Technical discussion
+4. Next steps
+
+# Notes
+1. Welcome
    * Note alternating meeting times and list of future meetings.
 2. Roundtable
    * WP0 (Roy T): progress made on linking especially WP2 and WP3
@@ -29,7 +35,5 @@
      * rock observation values for above
 4. Next steps
     * next meeting is [[15/16 July 2020|GKM Meeting 3. 2020 July 15 16]]
-
-# Outcomes
 
 [[return to GKM Public Wiki Home|Home]]
