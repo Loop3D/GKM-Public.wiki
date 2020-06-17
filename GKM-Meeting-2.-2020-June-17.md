@@ -9,9 +9,25 @@
 
 # Agenda
 1. Welcome
+   * Note alternating meeting times and list of future meetings.
 2. Roundtable
+   * WP0 (Roy T): progress made on linking especially WP2 and WP3
+   * WP2 (Mark J): model results shown from movement of data from WP2 (map2loop) to WP3 (LoopStruc, Geomodeller)
+   * WP1 
+     * Semantic Db (Will F, David L): incremental progress on  
+     * Consistency Checker (Marion P): progress on implementation in GEODE, soon to start testing
+     * Geoscience Ontology (Boyan B, Steve R)
+       * GKM repo open to invitees (email Boyan or Steve)
+       * draft initial documentation, ontology, and example encodings available
+     * Other (Gautier): to assess GKM repo for potential use
 3. Technical discussion
+  * WP1 (Steve R): petrophysics module drafted, work ongoing. Need to reconcile and link different type of data:
+    * global summary values for lithology physical properties (e.g. mag susceptibility, density)
+    * regional summary values for above
+    * formation summary values for above
+    * rock observation values for above
 4. Next steps
+    * next meeting is [[return to GKM Public Wiki Home|Home]]
 
 # Outcomes
 
