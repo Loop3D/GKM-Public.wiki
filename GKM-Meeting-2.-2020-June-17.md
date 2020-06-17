@@ -27,7 +27,7 @@
     * formation summary values for above
     * rock observation values for above
 4. Next steps
-    * next meeting is [[return to GKM Public Wiki Home|Home]]
+    * next meeting is [[15/16 July 2020|GKM Meeting 3. 2020 July 15 16]]
 
 # Outcomes
 
