@@ -21,11 +21,12 @@
        * draft initial documentation, ontology, and example encodings available
      * Other (Gautier): to assess GKM repo for potential use
 3. Technical discussion
-  * WP1 (Steve R): petrophysics module drafted, work ongoing. Need to reconcile and link different type of data:
-    * global summary values for lithology physical properties (e.g. mag susceptibility, density)
-    * regional summary values for above
-    * formation summary values for above
-    * rock observation values for above
+   * WP1 (Steve R): petrophysics module drafted, work ongoing. 
+     Need to reconcile and link different types of data:
+     * global summary values for lithology physical properties (e.g. mag susceptibility, density)
+     * regional summary values for above
+     * formation summary values for above
+     * rock observation values for above
 4. Next steps
     * next meeting is [[15/16 July 2020|GKM Meeting 3. 2020 July 15 16]]
 
