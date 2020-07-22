@@ -7,7 +7,7 @@
     * Meeting ID: 885 8049 6503
     * Password: 213498
 
-# Agenda
+# Notes
 1. Welcome
 2. Roundtable
   * **General**
@@ -28,10 +28,9 @@
   * **Other**
     * WP6: training workshops held with partner orgs (Mark Lindsay)
     * WP0: further progress on linking WPs (Roy Thomson)
-4. Next steps
+3. Next steps
     * No meeting Aug 2020.
     * [Next meeting 9 Sept 2020](https://github.com/Loop3D/GKM-Public/wiki/GKM-Meeting-4.-2020-Sept-9)
 
-# Outcomes
 
 [[return to GKM Public Wiki Home|Home]]
