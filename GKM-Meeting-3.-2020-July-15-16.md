@@ -23,7 +23,7 @@
   * **Knowledge repository** (Will Francis)
     * further promising testing of GraphDB + PostGIS with GA examples
   * **Machine Learning** 
-    * 3D modelling: making good progress (Mike Hillier for Rob )
+    * 3D modelling: making good progress (Mike Hillier)
     * Text extraction: turning POC extraction work into a production system to access all BGS materials (Rachel Heaven)
   * **Other**
     * WP6: training workshops held with partner orgs (Mark Lindsay for Robin Armit)
