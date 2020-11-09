@@ -7,5 +7,5 @@
 * [[2020 July 15/16 (17:00 Ottawa - Monthly)|GKM Meeting 3. 2020 July 15/16]]
 * [[2020 Sept 9 (8:00 Ottawa - Monthly)|GKM Meeting 4. 2020 Sept 9]]
 * [[2020 Oct 14/15 (17:00 Ottawa - Monthly)|GKM Meeting 5. 2020 Oct 14/15]]
-* [[2020 Nov 11 (8:00 Ottawa - Monthly)|GKM Meeting 6. 2020 Nov 11]]
+* [[2020 Nov 18 (8:00 Ottawa - Monthly)|GKM Meeting 6. 2020 Nov 11]]
 * [[2020 Dec 9/10 (17:00 Ottawa - Monthly)|GKM Meeting 7. 2020 Dec 9/10]]
