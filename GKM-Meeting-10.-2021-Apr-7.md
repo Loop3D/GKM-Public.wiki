@@ -3,6 +3,7 @@
 # Details
 * **Date:** Wed 7 Apr 2021 (NA, EU, AU) 
 * **Time 1:** Tucson 5:00 | Ottawa 8:00 | London 13:00 | Paris 14:00 | Perth 20:00 | Canberra 22:00
+* **Zoom:** see email or calendar invitation
 
 # Agenda
 1. Welcome
