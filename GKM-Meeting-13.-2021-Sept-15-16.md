@@ -1,7 +1,7 @@
 [[return to GKM Public Wiki Home|Home]]
 
 # Details
-* **Date:** Wed 15 Sep 2021 (NA, EU) | Thurs 16 Dec 2021 (AU)
+* **Date:** Wed 15 Sep 2021 (NA, EU) | Thurs 16 Sep 2021 (AU)
 * **Time 2:** Perth 5:00 | Canberra 7:00 | Tucson 14:00 | Ottawa 17:00 | London 22:00 | Paris 23:00 |
 * **Teams:** see email or calendar invitation
 
