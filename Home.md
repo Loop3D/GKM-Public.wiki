@@ -20,4 +20,4 @@
 * [[2021 Sep 15/16 (17:00 Ottawa - Monthly)|GKM Meeting 13. 2021 Sept 15/16]]
 * [[2021 Oct 6   (8:00 Ottawa - Monthly)|GKM Meeting 14. 2021 Oct 6]]
 * [[2021 Nov 10/11 (17:00 Ottawa - Monthly)|GKM Meeting 15. 2021 Nov 10/11]]
-* [[2021 Dec 1   (8:00 Ottawa - Monthly)|GKM Meeting 16. 2021 Dec 1]]
+* [[2021 Dec 8   (8:00 Ottawa - Monthly)|GKM Meeting 16. 2021 Dec 8]]
